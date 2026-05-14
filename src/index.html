@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Credit Management</title>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Alice the Assistant</h1>
+        <p class="subtitle">Helping you to track your monthly spendings :D</p>
+      </div>
+
+      <div class="card">
+        <p class="card-title">New Transaction</p>
+        <div class="input-grid">
+          <input type="text" id="itemInput" placeholder="Item e.g. Groceries" />
+          <input type="text" id="swipedInput" placeholder="Swiped (RM)" />
+          <input type="text" id="spentInput" placeholder="Spent (RM)" />
+        </div>
+        <label class="checkbox-row">
+          <input type="checkbox" id="sameAmount" />
+          Spent amount same as swiped
+        </label>
+        <div class="button-row">
+          <button id="transactionButton">Add Transaction</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <p class="card-title">Quick View</p>
+        <div class="quick-view">
+          <div class="stat-box">
+            <div class="stat-label">Total Swiped</div>
+            <div class="stat-value" id="totalSwiped">RM 0</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Total Spent</div>
+            <div class="stat-value" id="totalSpent">RM 0</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <p class="card-title">Statements</p>
+        <p class="card-subtitle">
+          You might want to screenshot this before reset!
+        </p>
+        <div id="statementList"></div>
+        <button id="reset">Reset Month</button>
+      </div>
+    </div>
+    <script src="./index.mjs" type="module"></script>
+  </body>
+</html>
